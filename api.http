@@ -1,0 +1,28 @@
+
+POST http://localhost:3000/register
+Content-Type: application/json
+
+{
+    "username": "tester_api",
+    "email": "tester.final@ejemplo.com",
+    "password": "mi_clave_secreta123"
+}
+
+GET http://localhost:3000/user
+
+
+PUT http://localhost:3000/user
+Content-Type: application/json
+
+{
+    "oldEmail": "tester.final@ejemplo.com",
+    "username": "tester_api",
+    "newEmail": "correo_nuevo@test.com"
+}
+
+DELETE http://localhost:3000/user
+Content-Type: application/json
+
+{
+    "email": "correo_nuevo@test.com"
+}
